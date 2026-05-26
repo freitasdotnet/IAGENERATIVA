@@ -1,7 +1,6 @@
 # 🧠 Caderno Temático: Inteligência Artificial Generativa na Prática
 
-> **Projeto DIO** · Explorando IA como ferramenta de aprendizagem ativa com NotebookLM  
-> **Autor:** [Seu Nome]  
+> **Projeto DIO** · Explorando IA como ferramenta de aprendizagem ativa com NotebookLM    
 > **Data:** Maio de 2026
 
 ---
